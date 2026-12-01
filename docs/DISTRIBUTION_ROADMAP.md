@@ -14,11 +14,12 @@ Status overview across fonts, input platforms, and international standards bodie
 - **Live Catalog:** <https://keyman.com/keyboards/pontic_greek> ([`keymanapp/keyboards#4180`](https://github.com/keymanapp/keyboards/pull/4180), merged 2026-10-07; v6.1 [`#4228`](https://github.com/keymanapp/keyboards/pull/4228), merged & published 2026-11-25)
 - **v6.1 Live Features:** Mobile `PostKeystroke` auto-shift (`shift` -> `default` return after capital letters), double-tap Shift sticky `caps` lock layer, unified mobile layout, `[SHIFT T_TONOS]` / `[SHIFT T_PONTIC_DK]` dead-key parity, and updated English help pages in [`keyman/`](../keyman/).
 
-## 3. Unicode / CLDR — Submitted on #547 (`unicode-submission`)
+## 3. Unicode / CLDR — Official Ticket Filed (`CLDR-19937`)
 
+- **Jira Ticket:** [`CLDR-19937`](https://unicode-org.atlassian.net/browse/CLDR-19937) (`locale-create`, `keyboards`) + Core Data Submission Form
 - **Branch:** `origin/unicode-submission` (`unicode/` directory)
 - **Contents:** Schema-validated CLDR Core Data draft (`pnt.xml`), CLDR Keyboard 3.0 XML (`cldr_keyboard_pnt.xml`, XSD-validated against UTS #35 Part 7), GPOS `anchors.json`, v6.0 TTF fonts, and full linguist verification credits (Prof. D.I. Zimov).
-- **Engagement:** Detailed package summary posted on `notofonts/latin-greek-cyrillic#547` tagging `@miloush` (Jan Kučera) for next steps toward formal CLDR Core Data & Keyboard 3.0 onboarding.
+- **Engagement:** Filed directly with the Unicode CLDR Technical Committee (`CLDR-19937`) alongside earlier coordination on `notofonts/latin-greek-cyrillic#547`.
 
 ## 4. Apple (iOS / iPadOS / macOS System Keyboard) — Prepared (`apple-submission`)
 
