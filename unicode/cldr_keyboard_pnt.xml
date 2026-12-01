@@ -7,7 +7,7 @@
 -->
 <keyboard3 xmlns="https://schemas.unicode.org/cldr/45/keyboard3" conformsTo="45" locale="pnt">
   <version number="6.0.0" />
-  <info author="Maxim Solomonidi, Prof. D.I. Zimov" name="Pontic Greek" layout="QWERTY" indicator="PNT" />
+  <info author="Maximian Solomonidis, Prof. D.I. Zimov" name="Pontic Greek" layout="QWERTY" indicator="PNT" />
 
   <displays>
     <display output="\m{tonos}" display="´" />

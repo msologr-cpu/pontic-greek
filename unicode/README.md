@@ -4,11 +4,11 @@
 **Language:** Pontic Greek (ISO 639-3: `pnt`, BCP 47: `pnt-Grek`)  
 **Script:** Greek (`Grek`, ISO 15924: 200)  
 **Default Locale / Subtag:** `pnt-Grek-GR` (`pnt_Grek_GR`, time cycle: `h` preferred / `H` allowed)  
-**Submitter:** Maxim Solomonidi (<msologr@gmail.com>), Independent Developer / Pontos AI Project  
+**Submitter:** Maximian Solomonidis (<msologr@gmail.com>), Independent Developer / Pontos AI Project  
 **Linguistic Expertise:** Prof. Dmitry I. Zimov (Author of the Academic Russian-Pontic Dictionary)  
 **GitHub (Unicode Branch):** <https://github.com/msologr-cpu/pontic-greek/tree/unicode-submission/unicode>  
 **GitHub (Main Repository):** <https://github.com/msologr-cpu/pontic-greek>  
-**Industry Acceptance:** Officially merged in **Google Noto Fonts** ([PR #581](https://github.com/notofonts/latin-greek-cyrillic/pull/581), Issue #547 closed), published in **SIL Keyman** ([PR #4180](https://github.com/keymanapp/keyboards/pull/4180)), and delivered to **Yandex**.
+**Industry Acceptance:** Officially merged in **Google Noto Fonts** ([PR #581](https://github.com/notofonts/latin-greek-cyrillic/pull/581), Issue #547 closed), published in **SIL Keyman** ([PR #4180](https://github.com/keymanapp/keyboards/pull/4180), v6.1 [PR #4228](https://github.com/keymanapp/keyboards/pull/4228)), and delivered to **Yandex**.
 
 ![Pontic Greek Keyboard Layout & Unicode Combining Model](keyboard_layout_diagram.png)
 
