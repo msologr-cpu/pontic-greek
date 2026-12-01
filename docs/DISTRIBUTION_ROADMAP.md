@@ -9,10 +9,10 @@ Status overview across fonts, input platforms, and international standards bodie
 - **Pull Request:** [#581](https://github.com/notofonts/latin-greek-cyrillic/pull/581) (Merged)
 - **Outcome:** All missing OpenType GPOS top (`U+030C`, `U+0306`) and bottom (`U+0324`) anchors calibrated across Pontic Sans & Pontic Serif v6.0 were reviewed and merged upstream into Noto sources (`NotoSans` & `NotoSerif`), permanently fixing Greek combining caron, breve, and diaeresis-below rendering for downstream Android, ChromeOS, Linux, and web deployments.
 
-## 2. SIL Keyman — Published (#4180) + v6.1 Update Prepared
+## 2. SIL Keyman — Published (#4180 & v6.1 #4228)
 
-- **Live Catalog:** <https://keyman.com/keyboards/pontic_greek> ([`keymanapp/keyboards#4180`](https://github.com/keymanapp/keyboards/pull/4180), merged 2026-10-07)
-- **v6.1 Update (Ready for PR):** Adds mobile `PostKeystroke` auto-shift (`shift` -> `default` return after capital letters), double-tap Shift sticky `caps` lock layer, `[SHIFT T_TONOS]` / `[SHIFT T_PONTIC_DK]` dead-key parity, and updated English help pages in [`keyman/`](../keyman/).
+- **Live Catalog:** <https://keyman.com/keyboards/pontic_greek> ([`keymanapp/keyboards#4180`](https://github.com/keymanapp/keyboards/pull/4180), merged 2026-10-07; v6.1 [`#4228`](https://github.com/keymanapp/keyboards/pull/4228), merged & published 2026-11-25)
+- **v6.1 Live Features:** Mobile `PostKeystroke` auto-shift (`shift` -> `default` return after capital letters), double-tap Shift sticky `caps` lock layer, unified mobile layout, `[SHIFT T_TONOS]` / `[SHIFT T_PONTIC_DK]` dead-key parity, and updated English help pages in [`keyman/`](../keyman/).
 
 ## 3. Unicode / CLDR — Submitted on #547 (`unicode-submission`)
 
