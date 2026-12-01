@@ -3,12 +3,13 @@
 **Target Platforms:** iOS / iPadOS (QuickType / Touch Keyboard + Long-Press Popups), macOS (`TIS` Hardware `.keylayout` + Input Source)  
 **Locale / BCP 47 Identifier:** `pnt` / `pnt-Grek` / `pnt-Grek-GR` (ISO 639-3: `pnt`, Script: `Grek`, Endonym: **Ποντιακά** / **Ρωμαίικα**)  
 **Normalization Standard:** Strictly Unicode NFC Canonical Sequences — zero Private Use Area (PUA) characters  
-**Submitter:** Maxim Solomonidi (`msologr@gmail.com`) · Independent Developer / Pontos AI Project  
+**Submitter:** Maximian Solomonidis (`msologr@gmail.com`) · Independent Developer / Pontos AI Project  
 **Linguistic & Orthographic Authority:** Prof. Dmitry I. Zimov (Author of the 17,000+ entry *Academic Russian-Pontic Dictionary*)  
+**Technical Advisor:** Ali Kuzhuget, iOS/ML/NLP Engineer  
 **Submission Branch:** `https://github.com/msologr-cpu/pontic-greek/tree/apple-submission/apple`  
 **Related Industry Acceptance:**
 - **Google Noto Fonts:** [`notofonts/latin-greek-cyrillic#581`](https://github.com/notofonts/latin-greek-cyrillic/pull/581) (Merged; resolves OpenType GPOS anchors in Issue `#547`)
-- **SIL Keyman:** [`keymanapp/keyboards#4180`](https://github.com/keymanapp/keyboards/pull/4180) (`https://keyman.com/keyboards/pontic_greek`, live in iOS/Android/Desktop Keyman catalog; v6.1 auto-shift + Caps Lock update prepared)
+- **SIL Keyman:** [`keymanapp/keyboards#4180`](https://github.com/keymanapp/keyboards/pull/4180) & v6.1 [`#4228`](https://github.com/keymanapp/keyboards/pull/4228) (`https://keyman.com/keyboards/pontic_greek`, live in iOS/Android/Desktop Keyman catalog with mobile auto-shift & Caps Lock)
 - **Unicode / CLDR Submission:** [`unicode-submission/unicode`](https://github.com/msologr-cpu/pontic-greek/tree/unicode-submission/unicode) (`pnt.xml` DTD-valid + `cldr_keyboard_pnt.xml` XSD-valid UTS #35 Part 7)
 
 ![Pontic Greek Keyboard Layout & Unicode Combining Model](keyboard_layout_diagram.png)

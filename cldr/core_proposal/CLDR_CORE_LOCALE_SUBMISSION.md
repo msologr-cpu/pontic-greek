@@ -1,6 +1,6 @@
 # Unicode CLDR Core Locale Data Proposal — Pontic Greek (`pnt`)
 
-> **Status:** Schema-verified and submitted on branch [`unicode-submission`](../../unicode) (referenced in `notofonts/latin-greek-cyrillic#547`). Submitter: Maxim Solomonidi (`msologr@gmail.com`). Linguistic advisor: Prof. D. I. Zimov.
+> **Status:** Schema-verified and prepared on branch [`unicode-submission`](../../unicode) (referenced in `notofonts/latin-greek-cyrillic#547`). Submitter: Maximian Solomonidis (`msologr@gmail.com`). Linguistic advisor: Prof. D. I. Zimov.
 
 ## 1. CLDR Core Data Submission Requirements
 
@@ -60,6 +60,6 @@ Context: UNESCO classifies Pontic as *Definitely Endangered* (2010 Atlas); world
 
 ## 6. Supporting References
 
-- SIL Keyman Keyboard: <https://keyman.com/keyboards/pontic_greek> ([PR #4180](https://github.com/keymanapp/keyboards/pull/4180))
+- SIL Keyman Keyboard: <https://keyman.com/keyboards/pontic_greek> ([PR #4180](https://github.com/keymanapp/keyboards/pull/4180), v6.1 [PR #4228](https://github.com/keymanapp/keyboards/pull/4228))
 - Google Noto GPOS Fix: [`notofonts/latin-greek-cyrillic#581`](https://github.com/notofonts/latin-greek-cyrillic/pull/581) (Issue [#547](https://github.com/notofonts/latin-greek-cyrillic/issues/547))
 - Source Repository: <https://github.com/msologr-cpu/pontic-greek>
