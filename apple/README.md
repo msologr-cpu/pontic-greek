@@ -10,7 +10,7 @@
 **Related Industry Acceptance:**
 - **Google Noto Fonts:** [`notofonts/latin-greek-cyrillic#581`](https://github.com/notofonts/latin-greek-cyrillic/pull/581) (Merged; resolves OpenType GPOS anchors in Issue `#547`)
 - **SIL Keyman:** [`keymanapp/keyboards#4180`](https://github.com/keymanapp/keyboards/pull/4180) & v6.1 [`#4228`](https://github.com/keymanapp/keyboards/pull/4228) (`https://keyman.com/keyboards/pontic_greek`, live in iOS/Android/Desktop Keyman catalog with mobile auto-shift & Caps Lock)
-- **Unicode / CLDR Submission:** Official Jira ticket [`CLDR-19937`](https://unicode-org.atlassian.net/browse/CLDR-19937) + [`unicode-submission/unicode`](https://github.com/msologr-cpu/pontic-greek/tree/unicode-submission/unicode) (`pnt.xml` DTD-valid + `cldr_keyboard_pnt.xml` XSD-valid UTS #35 Part 7)
+- **Unicode / CLDR Submission:** Official Jira tickets [`CLDR-19937`](https://unicode-org.atlassian.net/browse/CLDR-19937) (`locale-create`) and [`CLDR-19939`](https://unicode-org.atlassian.net/browse/CLDR-19939) (`keyboards`) + [`unicode-submission/unicode`](https://github.com/msologr-cpu/pontic-greek/tree/unicode-submission/unicode) (`pnt.xml` DTD-valid + `cldr_keyboard_pnt.xml` XSD-valid UTS #35 Part 7)
 
 ![Pontic Greek Keyboard Layout & Unicode Combining Model](keyboard_layout_diagram.png)
 

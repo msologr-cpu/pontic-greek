@@ -1,6 +1,6 @@
 # Unicode CLDR Core Locale Data Proposal — Pontic Greek (`pnt`)
 
-> **Status:** Official Unicode CLDR ticket filed at [`CLDR-19937`](https://unicode-org.atlassian.net/browse/CLDR-19937); schema-verified bundle on branch [`unicode-submission`](../../unicode). Submitter: Maximian Solomonidis (`msologr@gmail.com`). Linguistic advisor: Prof. D. I. Zimov.
+> **Status:** Official Unicode CLDR tickets filed at [`CLDR-19937`](https://unicode-org.atlassian.net/browse/CLDR-19937) (`locale-create`) and [`CLDR-19939`](https://unicode-org.atlassian.net/browse/CLDR-19939) (`keyboards`); schema-verified bundle on branch [`unicode-submission`](../../unicode). Submitter: Maximian Solomonidis (`msologr@gmail.com`). Linguistic advisor: Prof. D. I. Zimov.
 
 ## 1. CLDR Core Data Submission Requirements
 

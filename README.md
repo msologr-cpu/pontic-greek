@@ -48,7 +48,7 @@ Latest compiled releases are published on GitHub:
 
 - **Google Noto Fonts:** Merged upstream in [`notofonts/latin-greek-cyrillic#581`](https://github.com/notofonts/latin-greek-cyrillic/pull/581) (Issue [`#547`](https://github.com/notofonts/latin-greek-cyrillic/issues/547)).
 - **SIL Keyman:** Published via [`keymanapp/keyboards#4180`](https://github.com/keymanapp/keyboards/pull/4180) and updated to v6.1 (mobile auto-shift + Caps Lock) via [`keymanapp/keyboards#4228`](https://github.com/keymanapp/keyboards/pull/4228).
-- **Unicode / CLDR Submission:** Official Jira ticket [`CLDR-19937`](https://unicode-org.atlassian.net/browse/CLDR-19937) filed with complete schema-validated dossier (`pnt.xml`, `cldr_keyboard_pnt.xml`, `anchors.json`, fonts) on branch [`unicode-submission`](https://github.com/msologr-cpu/pontic-greek/tree/unicode-submission/unicode).
+- **Unicode / CLDR Submission:** Official Jira tickets [`CLDR-19937`](https://unicode-org.atlassian.net/browse/CLDR-19937) (`locale-create`) and [`CLDR-19939`](https://unicode-org.atlassian.net/browse/CLDR-19939) (`keyboards`) filed with complete schema-validated dossier (`pnt.xml`, `cldr_keyboard_pnt.xml`, `anchors.json`, fonts) on branch [`unicode-submission`](https://github.com/msologr-cpu/pontic-greek/tree/unicode-submission/unicode).
 - **Apple (iOS / macOS System Keyboard Proposal):** Dedicated English bundle prepared on branch `apple-submission/apple`.
 - **Technical Overview & Roadmap:** [`Explanation.md`](Explanation.md) · [`docs/DISTRIBUTION_ROADMAP.md`](docs/DISTRIBUTION_ROADMAP.md) · [`cldr/core_proposal/CLDR_CORE_LOCALE_SUBMISSION.md`](cldr/core_proposal/CLDR_CORE_LOCALE_SUBMISSION.md)
 
