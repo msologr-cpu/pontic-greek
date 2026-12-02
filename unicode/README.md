@@ -6,7 +6,7 @@
 **Default Locale / Subtag:** `pnt-Grek-GR` (`pnt_Grek_GR`, time cycle: `h` preferred / `H` allowed)  
 **Submitter:** Maximian Solomonidis (<msologr@gmail.com>), Independent Developer / Pontos AI Project  
 **Linguistic Expertise:** Prof. Dmitry I. Zimov (Author of the Academic Russian-Pontic Dictionary)  
-**Unicode CLDR Jira Ticket:** [CLDR-19937](https://unicode-org.atlassian.net/browse/CLDR-19937)  
+**Unicode CLDR Jira Tickets:** [CLDR-19937](https://unicode-org.atlassian.net/browse/CLDR-19937) (`locale-create`), [CLDR-19939](https://unicode-org.atlassian.net/browse/CLDR-19939) (`keyboards`)  
 **GitHub (Unicode Branch):** <https://github.com/msologr-cpu/pontic-greek/tree/unicode-submission/unicode>  
 **GitHub (Main Repository):** <https://github.com/msologr-cpu/pontic-greek>  
 **Industry Acceptance:** Officially merged in **Google Noto Fonts** ([PR #581](https://github.com/notofonts/latin-greek-cyrillic/pull/581), Issue #547 closed), published in **SIL Keyman** ([PR #4180](https://github.com/keymanapp/keyboards/pull/4180), v6.1 [PR #4228](https://github.com/keymanapp/keyboards/pull/4228)), and delivered to **Yandex**.
